@@ -19,7 +19,7 @@ It took a while to figure out this file sharing with WinSCP, I hope this is the 
 
 ### JS module 3
 
-[My link to js mod 1 and 2 folder at users.metropolia.fi](https://users.metropolia.fi/~gokhank/Software2-JavaScript_Assignments/Mod01-02/)
+[My link to js mod 1 and 2 folder at users.metropolia.fi](https://users.metropolia.fi/~gokhank/Software2-JavaScript_Assignments/Mod03/)
 
 Completed assignments:
 
